@@ -1,0 +1,24 @@
+
+   num_links  num_words  has_offer  sender_score  all_caps  is_spam
+0          3         98          1      0.718607         0        0
+1          0        170          0      0.698901         1        0
+2          0         38          0      0.620466         0        0
+3          0        116          0      0.701755         0        0
+4          3         89          1      0.583621         1        1
+
+Accuracy: 0.9535
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.97      0.98      0.97      3631
+           1       0.76      0.72      0.74       369
+
+    accuracy                           0.95      4000
+   macro avg       0.87      0.85      0.86      4000
+weighted avg       0.95      0.95      0.95      4000
+
+
+Confusion Matrix:
+[[3548   83]
+ [ 103  266]]
